@@ -1,0 +1,16 @@
+QUERY:
+How do I reset my password?
+
+ASSISTANT ANSWER:
+To reset your password, go to the sign-in page and select **Forgot password?** or **Reset password**. Enter the email address associated with your account, then follow the instructions in the reset email. Check your spam or junk folder if it doesn’t arrive.
+
+If you no longer have access to that email or the reset link doesn’t work, contact the service’s support team for help.
+
+WEB SEARCH ANSWER:
+To reset your password:
+
+1. Go to the service’s sign-in page and select **Forgot password?** or **Reset password**.
+2. Enter the email address associated with your account.
+3. Follow the instructions in the password-reset email to choose a new password.
+
+If the email doesn’t arrive, check your spam or junk folder and make sure you entered the email address linked to your account. If you can’t access that email or the reset link doesn’t work, contact the service’s support team for help.
